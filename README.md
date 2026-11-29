@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A001419](https://oeis.org/A001419), Madras, Ann. Comb. 3 (1999): **candidate** (2026-11-13: repository built (core c6)). Certificate: complete.
+- [A001419](https://oeis.org/A001419), Madras, Ann. Comb. 3 (1999): **verified** (2026-11-29: the guide's own check: source read, application checked, live entry compared (29 Nov 2026 WITA); the entry lacks the reference). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
