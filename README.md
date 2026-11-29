@@ -1,7 +1,7 @@
 # OEIS A001419: reference for holey polyominoes (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 28 Nov 2026).
+**OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
 - [A001419](https://oeis.org/A001419), Madras, Ann. Comb. 3 (1999): **candidate** (2026-11-13: repository built (core c6)). Certificate: complete.
 
