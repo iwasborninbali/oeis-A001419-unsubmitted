@@ -1,7 +1,7 @@
 # OEIS A001419: reference for holey polyominoes (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 4 Dec 2026).
+**OEIS status: not submitted** (lab registry, 5 Dec 2026).
 
 - [A001419](https://oeis.org/A001419), Madras, Ann. Comb. 3 (1999): **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-present in A000105 (comment of Johann Peters, Jan 06 2024: a consequence of Madras's pattern theorem), missing in A001419). Certificate: complete.
 
